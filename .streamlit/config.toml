@@ -1,0 +1,9 @@
+# Starter theme matching design-system/tokens.json.
+# Lives in the repository root: .streamlit/config.toml
+# In Lab 8.2 the agent creates theme.py and keeps this file in sync with the tokens.
+[theme]
+primaryColor = "#1F3A8A"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F4F6"
+textColor = "#111827"
+font = "sans serif"

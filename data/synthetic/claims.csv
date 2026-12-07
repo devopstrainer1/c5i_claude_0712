@@ -1,0 +1,6 @@
+claim_id,claimant,policy_no,loss_date,amount,summary,outcome
+C-1001,Test Person One,POL-0001,2026-01-14,1200.00,Water damage to kitchen from burst pipe,Approved
+C-1002,Test Person Two,POL-0002,2026-02-03,8500.00,Rear-end collision minor injury,Escalated
+C-1003,Test Person Three,POL-0003,2026-02-20,430.00,Cracked windscreen,Approved
+C-1004,Test Person Four,POL-0004,2026-03-11,15000.00,Warehouse fire partial loss,Request documents
+C-1005,Test Person Five,POL-0005,2026-03-29,900.00,Stolen bicycle from garage,Rejected
